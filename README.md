@@ -2,7 +2,7 @@
 
 <p> Je suis Stéphan</p>
 
-<p>Comprendre les besoins des utilisateurs est la base du concepteur d'applications. Créer et/ou maintenir une application métier pour gagner en efficacité, en sécurisant les workflows du client voila tout l'objet de mon ambition.
+<p>Comprendre les besoins des utilisateurs est la base du métier de concepteur d'applications. Créer et/ou maintenir une application métier pour gagner en efficacité, en sécurisant les workflows du client voila tout l'objet de mon ambition.
 Ma double expérience en développement et en comptabilité/gestion m’aide à comprendre vos besoins et à simplifier votre activité</p>
 
 - 📫 vous pouvez me joindre : **contact@nohcuor.fr**
